@@ -1,0 +1,1 @@
+All learning takes studying, and studying can be learned.  [checkit](https://thinkeracademy.com/5-study-skills-to-accelerate-your-learning/)  
