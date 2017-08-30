@@ -1,0 +1,8 @@
+Cross-subject resources you will want to refer to always as a reference or for study questions.
+
+[javascript dot info](https://javascript.info)
+
+[You Don't Know JS](https://github.com/getify/You-Dont-Know-JS)
+
+[thatjsdude study topics](http://www.thatjsdude.com/interview/index.html)
+[thatjsdude home page](http://www.thatjsdude.com/)
