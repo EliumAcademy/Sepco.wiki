@@ -4,5 +4,7 @@ Cross-subject resources you will want to refer to always as a reference or for s
 
 [You Don't Know JS](https://github.com/getify/You-Dont-Know-JS)
 
+[MDN tutorials](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+
 [thatjsdude study topics](http://www.thatjsdude.com/interview/index.html)
 [thatjsdude home page](http://www.thatjsdude.com/)
