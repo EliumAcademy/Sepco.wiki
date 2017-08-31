@@ -10,6 +10,8 @@ Cross-subject resources you will want to refer to always as a reference or for s
 
 [The modules we'll cover in class](https://github.com/jankeLearning/content-md/tree/master/npm-modules)
 
+[NYU's JS course](https://github.com/advanced-js/syllabus#beginner-materials)
+
 [Frontend Handbook](https://www.frontendhandbook.com)
 
 [computerphile](https://www.youtube.com/user/Computerphile)
