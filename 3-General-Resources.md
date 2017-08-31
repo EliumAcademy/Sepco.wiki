@@ -10,7 +10,6 @@ Cross-subject resources you will want to refer to always as a reference or for s
 
 [computerphile](https://www.youtube.com/user/Computerphile)
 
-[thatjsdude study topics](http://www.thatjsdude.com/interview/index.html)
-[thatjsdude home page](http://www.thatjsdude.com/)
+[thatjsdude](http://www.thatjsdude.com/)
 
 [nodeschool](https://nodeschool.io/)
