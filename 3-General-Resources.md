@@ -13,3 +13,5 @@ Cross-subject resources you will want to refer to always as a reference or for s
 [thatjsdude](http://www.thatjsdude.com/)
 
 [nodeschool](https://nodeschool.io/)
+
+[sideways dictionary](https://sidewaysdictionary.com)
