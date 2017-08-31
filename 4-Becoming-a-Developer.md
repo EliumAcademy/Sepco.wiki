@@ -1,1 +1,4 @@
 [8 good habits](https://www.youtube.com/watch?v=DwQ7psiU23I&index=1&list=PL0zVEGEvSaeGY3RMjGo4CgMPN42_U9Glu)
+
+Interview Prep
+* [thoughts from quora](https://www.quora.com/What-are-the-most-important-JavaScript-concepts-to-know-for-a-job-interview)
