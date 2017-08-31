@@ -6,6 +6,8 @@ Cross-subject resources you will want to refer to always as a reference or for s
 
 [MDN tutorials](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
+[Beta Free Code Camp](https://beta.freecodecamp.com/en/map)
+
 [computerphile](https://www.youtube.com/user/Computerphile)
 
 [thatjsdude study topics](http://www.thatjsdude.com/interview/index.html)
