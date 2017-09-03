@@ -8,6 +8,8 @@ Cross-subject resources you will want to refer to always as a reference or for s
 
 [Beta Free Code Camp](https://beta.freecodecamp.com/en/map)
 
+[developers.google](https://developers.google.com/web/)
+
 [The modules we'll cover in class](https://github.com/jankeLearning/content-md/tree/master/npm-modules)
 
 [Frontend Handbook](https://www.frontendhandbook.com)
