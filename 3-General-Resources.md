@@ -10,7 +10,7 @@ Cross-subject resources you will want to refer to always as a reference or for s
 
 [developers.google](https://developers.google.com/web/)
 
-[The modules we'll cover in class](https://github.com/jankeLearning/content-md/tree/master/npm-modules)
+[jsGarden](http://bonsaiden.github.io/JavaScript-Garden/)
 
 [Frontend Handbook](https://www.frontendhandbook.com)
 
