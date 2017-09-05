@@ -10,6 +10,8 @@ Cross-subject resources you will want to refer to always as a reference or for s
 
 [developers.google](https://developers.google.com/web/)
 
+[funfunfunction youtube channel](https://www.youtube.com/channel/UCO1cgjhGzsSYb1rsB4bFe4Q)
+
 [jsGarden](http://bonsaiden.github.io/JavaScript-Garden/)
 
 [advanced design pattern reference](http://shichuan.github.io/javascript-patterns)
@@ -19,6 +21,8 @@ Cross-subject resources you will want to refer to always as a reference or for s
 [computerphile](https://www.youtube.com/user/Computerphile)
 
 [thatjsdude](http://www.thatjsdude.com/)
+
+[gitbook of practice](http://tcorral.github.io/javascript-challenges-book/)
 
 [dripofjs](http://adripofjavascript.com)
 
