@@ -18,7 +18,7 @@ Cross-subject resources you will want to refer to always as a reference or for s
 
 [jsGarden](http://bonsaiden.github.io/JavaScript-Garden/)
 
-[advanced design pattern reference](http://shichuan.github.io/javascript-patterns)
+[rithmschool free stuff](https://www.rithmschool.com/courses/javascript)
 
 [Frontend Handbook](https://www.frontendhandbook.com)
 
