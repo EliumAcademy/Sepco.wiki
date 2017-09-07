@@ -8,6 +8,8 @@ Cross-subject resources you will want to refer to always as a reference or for s
 
 [Beta Free Code Camp](https://beta.freecodecamp.com/en/map)
 
+[HTMLdog](http://htmldog.com)
+
 [developers.google](https://developers.google.com/web/)
 
 [funfunfunction youtube channel](https://www.youtube.com/channel/UCO1cgjhGzsSYb1rsB4bFe4Q)
