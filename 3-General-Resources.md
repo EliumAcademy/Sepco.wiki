@@ -18,7 +18,7 @@ Cross-subject resources you will want to refer to always as a reference or for s
 
 [jsGarden](http://bonsaiden.github.io/JavaScript-Garden/)
 
-[rithmschool free stuff](https://www.rithmschool.com/courses/javascript)
+[rithmschool free stuff](https://www.rithmschool.com/courses)
 
 [Frontend Handbook](https://www.frontendhandbook.com)
 
