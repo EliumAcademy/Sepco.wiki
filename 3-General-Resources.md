@@ -8,6 +8,8 @@ Cross-subject resources you will want to refer to always as a reference or for s
 
 [Beta Free Code Camp](https://beta.freecodecamp.com/en/map)
 
+[eloquent javascript](http://eloquentjavascript.net)
+
 [HTMLdog](http://htmldog.com)
 
 [developers.google](https://developers.google.com/web/)
