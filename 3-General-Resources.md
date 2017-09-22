@@ -2,6 +2,8 @@ Cross-subject resources you will want to refer to always as a reference or for s
 
 [javascript dot info](https://javascript.info)
 
+[readthedocs](http://js4py.readthedocs.io/en/latest/index.html)
+
 [You Don't Know JS](https://github.com/getify/You-Dont-Know-JS)
 
 [MDN tutorials](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
