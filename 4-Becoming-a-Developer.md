@@ -3,4 +3,6 @@
 Interview Prep
 * [thoughts from quora](https://www.quora.com/What-are-the-most-important-JavaScript-concepts-to-know-for-a-job-interview)  
   
-* [from adrien](https://github.com/kamranahmedse/developer-roadmap)
+* [from adrien](https://github.com/kamranahmedse/developer-roadmap)  
+  
+* [a coggle](https://coggle.it/diagram/Vz9LvW8byvN0I38x)
