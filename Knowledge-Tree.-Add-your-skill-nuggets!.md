@@ -17,30 +17,34 @@ Found a good video tutorial, article, code gist/snippet, or even interactive too
 * **APIs**
     * Your Ressource here: 
 
+* **Add another skill here?**
+    * Your Ressource here: 
+    * **Add a sub-skill?**
+        * Ressource: 
 # NPM & JavaScript Ecosystem
 * Using Gulp/Task Runners
     * Ressource: https://www.youtube.com/watch?v=1rw9MfIleEg 
 
 
 # Express & Node.js
-* **Specific Skill Here*
+* **Specific Skill Here**
     * Your Ressource here: 
-* **Specific Skill Here*
+* **Specific Skill Here**
     * Your Ressource here: 
-* **Specific Skill Here*
+* **Specific Skill Here**
     * Your Ressource here: 
 
 
 # Mongo.db
-* **Specific Skill Here*
+* **Specific Skill Here**
     * Your Ressource here: 
-* **Specific Skill Here*
+* **Specific Skill Here**
     * Your Ressource here: 
-* **Specific Skill Here*
+* **Specific Skill Here**
     * Your Ressource here: 
 # React
 
-* **Specific Skill Here*
+* **Specific Skill Here**
     * Your Ressource here: 
-* **Specific Skill Here*
+* **Specific Skill Here**
     * Your Ressource here: 
