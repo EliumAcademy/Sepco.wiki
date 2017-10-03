@@ -1,1 +1,1 @@
-coming soon
+[to automate or not to automate](http://marcgg.com/blog/2015/09/30/automate-repetitive-tasks/)
