@@ -1,3 +1,18 @@
-[Master the JavaScript Interview: What is Functional Programming?](https://medium.com/javascript-scene/master-the-javascript-interview-what-is-functional-programming-7f218c68b3a0)
+Getting hired guide:  [Odin Project](https://www.theodinproject.com/courses/getting-hired)
 
-[10 Interview Questions Every JavaScript Developer Should Know](https://medium.com/javascript-scene/10-interview-questions-every-javascript-developer-should-know-6fa6bdf5ad95)
+CS 101:
+  * resource:  "computer science distilled" Wladson Filho
+  * other resources:
+    * [Short article introudction](https://code.tutsplus.com/tutorials/understanding-the-principles-of-algorithm-design--net-26561).  Example-based, quite good.
+    * [Deeper introduction](http://algorithms.openmymind.net) with entries on several searches and data types, including some we will cover.  Everything outside of what we will cover is more advanced.
+    * [introduction via sorting and data structures](https://medium.com/@yanganif/tackling-javascript-algorithms-66f1ac9770dc)
+    * [CodeMonk](https://www.hackerearth.com/fr/practice/codemonk/).  Brilliant.
+    * [hackerearth data structures](https://www.hackerearth.com/fr/practice/data-structures/arrays/1-d/tutorial/)
+    * [hackerearth index page](https://www.hackerearth.com/fr/practice/)    
+    * [Open your mind!](http://algorithms.openmymind.net)  
+    * [pseudocode and algorithms](https://www.youtube.com/watch?v=6hfOvs8pY1k) 
+    * [a full course, free](https://www.rithmschool.com/courses/javascript-computer-science-fundamentals), [and their exercises](https://github.com/rithmschool/javascript_computer_science_exercises)  
+    * [Cool guy's home page](http://tivrama.github.io)  
+    * http://stackoverflow.com/questions/487258/plain-english-explanation-of-big-o  
+    * [clean examples](https://github.com/LindsayElia/algoClass)
+    * [benoitvallon](https://github.com/benoitvallon/computer-science-in-javascript)
