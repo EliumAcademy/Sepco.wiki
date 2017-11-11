@@ -18,7 +18,7 @@ CS 101:
     * [clean examples](https://github.com/LindsayElia/algoClass)
     * [benoitvallon](https://github.com/benoitvallon/computer-science-in-javascript)
 
-Functional Programming:
+Functional Programming:  
     * https://github.com/jankeLearning/content-md/blob/master/js/06-FP-1.md
     * https://github.com/DrBoolean/mostly-adequate-guide
     * https://github.com/jankeLearning/content-md/blob/master/app-design/09-immutable-data.md
