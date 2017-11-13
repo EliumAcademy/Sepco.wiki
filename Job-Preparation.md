@@ -51,3 +51,4 @@ Job app websites:
   * https://angel.co/frontend-developer/jobs 
   * http://stackoverflow.com/jobs?tl=frontend 
   * http://realdolmen.com/
+  * https://www.vdab.be
