@@ -8,7 +8,7 @@ Portfolio - finish them
   * [the anti-pattern](http://anti-pattern.com/github-is-your-resume-now)
   * [gainlo article](http://blog.gainlo.co/index.php/2015/11/13/how-to-make-github-as-your-new-resume/)
   * [an example](http://kangax.github.io/)
-  * [segment analytics](https://segment.com)
+  * [tracking analytics](https://docs.google.com/presentation/d/1KNmpPsJrAhYl9Ru_F_0itfn-_Tx3JCBntRJWA_mQkMU/pub?start=false&loop=false&delayms=3000&slide=id.p)
 
 Interview prep articles:
   * https://medium.com/javascript-scene/10-interview-questions-every-javascript-developer-should-know-6fa6bdf5ad95
