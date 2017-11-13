@@ -32,6 +32,8 @@ CS 101:
     * http://stackoverflow.com/questions/487258/plain-english-explanation-of-big-o  
     * [clean examples](https://github.com/LindsayElia/algoClass)
     * [benoitvallon](https://github.com/benoitvallon/computer-science-in-javascript)
+    * [stanford](http://online.stanford.edu/course/computer-science-101-self-paced)
+    * [harvard](https://www.edx.org/course/introduction-computer-science-harvardx-cs50x)
 
 Functional Programming:  
   * https://github.com/jankeLearning/content-md/blob/master/js/06-FP-1.md
@@ -39,6 +41,10 @@ Functional Programming:
   * https://github.com/jankeLearning/content-md/blob/master/app-design/09-immutable-data.md
   * https://github.com/jankeLearning/content-md/blob/master/npm-modules/09-lodash.md
   * currying: https://blog.hellojs.org/object-oriented-programming-vs-functional-programming-best-of-both-worlds-66d63a4b935b
+  * [reactivex explains it all](http://reactivex.io/learnrx/)
+  * libraries 
+    * [reactivex](http://reactivex.io)
+    * [rxjs](http://reactivex.io/rxjs/) 
   * oop vs fp
     * https://stackoverflow.com/questions/37231841/beginner-javascript-oop-vs-functional
     * good comparison example: https://github.com/juliomatcom/object-vs-functional-js
@@ -48,10 +54,18 @@ Functional Programming:
 ES6 and Next Level JS:
   * https://github.com/hackages/es6.koans
   * https://github.com/jankeLearning/content-md/blob/master/js/09-es6.md
-  * [two pillars](https://medium.com/javascript-scene/javascript-training-sucks-284b53666245) - and my third pillar: async
+  * [two pillars](https://medium.com/javascript-scene/javascript-training-sucks-284b53666245) - and my third pillar: async  
+  * [the weird parts](https://www.udemy.com/understand-javascript/)
 
 Practice:
   * https://docs.google.com/forms/d/e/1FAIpQLSe6xHtuVf4PY-HCzY_o3AKrY1t7RpLpYjeAX7Z8sR4uPR8xYA/viewform?usp=sf_link
+  * [leetcode](https://leetcode.com)   
+  * [exercism](http://exercism.io)
+  * [euler](https://projecteuler.net)
+  * [nodeschool](https://nodeschool.io)
+  * [code wars](https://www.codewars.com)
+  * [coderbyte](https://coderbyte.com)
+  * [hacker rank](https://www.hackerrank.com)
 
 Job app websites:
   * https://www.creativeskills.be/  (Once you register you can change the language) 
