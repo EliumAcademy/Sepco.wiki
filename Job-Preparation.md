@@ -2,8 +2,13 @@ Getting hired guide:  [Odin Project](https://www.theodinproject.com/courses/gett
 
 Being hired guide: [clean coder](https://www.amazon.com/Clean-Coder-Conduct-Professional-Programmers/dp/0137081073)
 
-Portfolio -
-  finish them
+Portfolio - finish them
+  * [odin's advice](https://www.theodinproject.com/courses/getting-hired/lessons/building-your-personal-website), and some examples
+  * [thinkful article](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
+  * [the anti-pattern](http://anti-pattern.com/github-is-your-resume-now)
+  * [gainlo article](http://blog.gainlo.co/index.php/2015/11/13/how-to-make-github-as-your-new-resume/)
+  * [an example](http://kangax.github.io/)
+  * [segment analytics](https://segment.com)
 
 Interview prep articles:
   * https://medium.com/javascript-scene/10-interview-questions-every-javascript-developer-should-know-6fa6bdf5ad95
