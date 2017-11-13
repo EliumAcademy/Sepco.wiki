@@ -1,3 +1,3 @@
-[Samuel's Profile](https://sseun43.github.io/)
-[George Ingram's Profile](https://ivoryblakk.github.io/)
-[Sanni Youboty's Profile](https://theutmost.github.io/)
+1. [Samuel's Profile](https://sseun43.github.io/)
+2. [George Ingram's Profile](https://ivoryblakk.github.io/)
+3. [Sanni Youboty's Profile](https://theutmost.github.io/)
