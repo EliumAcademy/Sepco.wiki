@@ -4,11 +4,13 @@ Being hired guide: [clean coder](https://www.amazon.com/Clean-Coder-Conduct-Prof
 
 Portfolio - finish them
   * [odin's advice](https://www.theodinproject.com/courses/getting-hired/lessons/building-your-personal-website), and some examples
+  * [an example](http://andysmith.me), and its [source code](https://github.com/Smittey/smittey.github.io)
   * [thinkful article](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
   * [the anti-pattern](http://anti-pattern.com/github-is-your-resume-now)
   * [gainlo article](http://blog.gainlo.co/index.php/2015/11/13/how-to-make-github-as-your-new-resume/)
-  * [an example](http://kangax.github.io/)
   * [tracking analytics](https://docs.google.com/presentation/d/1KNmpPsJrAhYl9Ru_F_0itfn-_Tx3JCBntRJWA_mQkMU/pub?start=false&loop=false&delayms=3000&slide=id.p)
+  * [a quora question](https://www.quora.com/What-is-the-difference-between-a-portfolio-Github-and-CV-for-a-programmer)
+
 
 Interview prep articles:
   * https://medium.com/javascript-scene/10-interview-questions-every-javascript-developer-should-know-6fa6bdf5ad95
