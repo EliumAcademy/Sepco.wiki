@@ -4,7 +4,8 @@ Being hired guide: [clean coder](https://www.amazon.com/Clean-Coder-Conduct-Prof
 
 Portfolio - finish them
   * [odin's advice](https://www.theodinproject.com/courses/getting-hired/lessons/building-your-personal-website), and some examples
-  * [an example](http://andysmith.me), and its [source code](https://github.com/Smittey/smittey.github.io)
+  * [really cool ones](https://github.com/iRaul/awesome-portfolios)
+  * [a github example](http://andysmith.me), and its [source code](https://github.com/Smittey/smittey.github.io)
   * [thinkful article](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
   * [the anti-pattern](http://anti-pattern.com/github-is-your-resume-now)
   * [gainlo article](http://blog.gainlo.co/index.php/2015/11/13/how-to-make-github-as-your-new-resume/)
