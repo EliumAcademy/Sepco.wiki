@@ -20,6 +20,7 @@ ______________________
 
 ### Portfolios
   * [odin's advice](https://www.theodinproject.com/courses/getting-hired/lessons/building-your-personal-website), and some examples
+  * [a gh-pages building tool](https://www.npmjs.com/package/gh-pages)
   * [really cool ones](https://github.com/iRaul/awesome-portfolios)
   * [a github example](http://andysmith.me), and its [source code](https://github.com/Smittey/smittey.github.io)
   * [thinkful article](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
@@ -40,7 +41,7 @@ ______________________
 ### JS ecosystem:
   * [including a helpful vocab list](https://www.sitepoint.com/top-javascript-frameworks-libraries-tools-use/#trickyterminology)
   * [an overview](https://medium.com/javascript-scene/top-javascript-frameworks-topics-to-learn-in-2017-700a397b711)  
-  * [another overview]https://medium.com/@bojzi/overview-of-the-javascript-ecosystem-8ec4a0b7a7be  
+  * [another overview](https://medium.com/@bojzi/overview-of-the-javascript-ecosystem-8ec4a0b7a7be)  
   * [Collection of articles](http://blog.thefirehoseproject.com/posts/category/industry-knowledge/)
 
 [TOP](#index)
