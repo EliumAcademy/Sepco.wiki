@@ -32,14 +32,15 @@ ______________________
 
 ### Interview prep:
   * https://medium.com/javascript-scene/10-interview-questions-every-javascript-developer-should-know-6fa6bdf5ad95
-  * https://medium.com/javascript-scene/master-the-javascript-interview-what-is-functional-programming-7f218c68b3a0
+  * https://medium.com/javascript-scene/master-the-javascript-interview-what-is-functional-programming-7f218c68b3a0  
 
 [TOP](#index)
 
 ### JS ecosystem:
   * [including a helpful vocab list](https://www.sitepoint.com/top-javascript-frameworks-libraries-tools-use/#trickyterminology)
   * [an overview](https://medium.com/javascript-scene/top-javascript-frameworks-topics-to-learn-in-2017-700a397b711)  
-  * [another overview]https://medium.com/@bojzi/overview-of-the-javascript-ecosystem-8ec4a0b7a7be
+  * [another overview]https://medium.com/@bojzi/overview-of-the-javascript-ecosystem-8ec4a0b7a7be  
+  * [Collection of articles](http://blog.thefirehoseproject.com/posts/category/industry-knowledge/)
 
 [TOP](#index)
 
