@@ -1,8 +1,24 @@
-Getting hired guide:  [Odin Project](https://www.theodinproject.com/courses/getting-hired)
+# Having and Getting a Job
 
-Being hired guide: [clean coder](https://www.amazon.com/Clean-Coder-Conduct-Professional-Programmers/dp/0137081073)
+### Index
+  * [getting hired](#getting-hired)
+  * [being hired](#being-hired)
+  * [portfolios](#portfolios)
+  * [interview prep](#interview-prep)
+  * [JS ecosystemm](#js-ecosystem)
+  * [CS 101](#cs-101)
+  * [functional programming](#funcitonal-programming)
+  * [advanced JS](#advanced-js)
+  * [javascript practice](#javascript-practice)
+  * [job search sites](#job-search-sites)
+______________________
+### Getting hired
+  * [Odin Project](https://www.theodinproject.com/courses/getting-hired)
 
-Portfolio - finish them
+### Being hired
+  * [clean coder](https://www.amazon.com/Clean-Coder-Conduct-Professional-Programmers/dp/0137081073)
+
+### Portfolios
   * [odin's advice](https://www.theodinproject.com/courses/getting-hired/lessons/building-your-personal-website), and some examples
   * [really cool ones](https://github.com/iRaul/awesome-portfolios)
   * [a github example](http://andysmith.me), and its [source code](https://github.com/Smittey/smittey.github.io)
@@ -12,12 +28,22 @@ Portfolio - finish them
   * [tracking analytics](https://docs.google.com/presentation/d/1KNmpPsJrAhYl9Ru_F_0itfn-_Tx3JCBntRJWA_mQkMU/pub?start=false&loop=false&delayms=3000&slide=id.p)
   * [a quora question](https://www.quora.com/What-is-the-difference-between-a-portfolio-Github-and-CV-for-a-programmer)
 
+[TOP](#index)
 
-Interview prep articles:
+### Interview prep:
   * https://medium.com/javascript-scene/10-interview-questions-every-javascript-developer-should-know-6fa6bdf5ad95
   * https://medium.com/javascript-scene/master-the-javascript-interview-what-is-functional-programming-7f218c68b3a0
 
-CS 101:
+[TOP](#index)
+
+### JS ecosystem:
+  * [including a helpful vocab list](https://www.sitepoint.com/top-javascript-frameworks-libraries-tools-use/#trickyterminology)
+  * [an overview](https://medium.com/javascript-scene/top-javascript-frameworks-topics-to-learn-in-2017-700a397b711)  
+  * [another overview]https://medium.com/@bojzi/overview-of-the-javascript-ecosystem-8ec4a0b7a7be
+
+[TOP](#index)
+
+### CS 101
   * resource:  "computer science distilled" Wladson Filho
   * other resources:
     * [Short article introudction](https://code.tutsplus.com/tutorials/understanding-the-principles-of-algorithm-design--net-26561).  Example-based, quite good.
@@ -36,7 +62,9 @@ CS 101:
     * [stanford](http://online.stanford.edu/course/computer-science-101-self-paced)
     * [harvard](https://www.edx.org/course/introduction-computer-science-harvardx-cs50x)
 
-Functional Programming:  
+[TOP](#index)
+
+### Functional Programming  
   * https://github.com/jankeLearning/content-md/blob/master/js/06-FP-1.md
   * https://github.com/DrBoolean/mostly-adequate-guide
   * https://github.com/jankeLearning/content-md/blob/master/app-design/09-immutable-data.md
@@ -52,13 +80,17 @@ Functional Programming:
     * oop: data bundled with functionality  
     * fp: functionality bundled with data
 
-ES6 and Next Level JS:
+[TOP](#index)
+
+### advanced JS
   * https://github.com/hackages/es6.koans
   * https://github.com/jankeLearning/content-md/blob/master/js/09-es6.md
   * [two pillars](https://medium.com/javascript-scene/javascript-training-sucks-284b53666245) - and my third pillar: async  
   * [the weird parts](https://www.udemy.com/understand-javascript/)
 
-Practice:
+[TOP](#index)
+
+### javascript practice
   * https://docs.google.com/forms/d/e/1FAIpQLSe6xHtuVf4PY-HCzY_o3AKrY1t7RpLpYjeAX7Z8sR4uPR8xYA/viewform?usp=sf_link
   * [leetcode](https://leetcode.com)   
   * [exercism](http://exercism.io)
@@ -68,7 +100,9 @@ Practice:
   * [coderbyte](https://coderbyte.com)
   * [hacker rank](https://www.hackerrank.com)
 
-Job app websites:
+[TOP](#index)
+
+### Job search sites
   * https://www.creativeskills.be/  (Once you register you can change the language) 
   * https://www.stepstone.be/en/ 
   * https://www.linkedin.com/jobs/frontend-developer-jobs
@@ -77,3 +111,5 @@ Job app websites:
   * http://stackoverflow.com/jobs?tl=frontend 
   * http://realdolmen.com/
   * https://www.vdab.be
+
+[TOP](#index)
